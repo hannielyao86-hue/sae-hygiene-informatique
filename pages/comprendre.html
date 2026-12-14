@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprendre - Ransomware</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="logo">
+            <span class="logo-mark"><i class="fa-solid fa-shield-halved"></i></span>
+            <span>RANSOMWARE</span>
+        </div>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="comprendre.html" class="active">Comprendre</a>
+            <a href="prevenir.html">Prévenir</a>
+            <a href="reagir.html">Réagir</a>
+            <a href="sources.html">Ressources</a>
+            <button class="nav-btn" type="button">Recherche</button>
+        </nav>
+    </header>
+    <section class="hero hero-blue">
+        <div class="hero-text">
+            <h1>Qu’est-ce qu’un ransomware ?</h1>
+            <p>Comprendre le fonctionnement des rançongiciels, leurs objectifs et les personnes qu’ils ciblent.</p>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+            <div class="device">
+                <i class="fa-solid fa-laptop"></i>
+                <div class="padlock"><i class="fa-solid fa-lock"></i></div>
+            </div>
+        </div>
+    </section>
+    <main class="page-content">
+        <section class="info-grid">
+            <nav class="side-menu" aria-label="Sommaire de la page">
+                <a class="menu-item active" href="#definition" aria-current="location">
+                    <span class="num">1</span><span>Définition</span>
+                </a>
+                <a class="menu-item" href="#objectifs">
+                    <span class="num">2</span><span>Objectifs des attaquants</span>
+                </a>
+                <a class="menu-item" href="#cibles">
+                    <span class="num">3</span><span>Personnes et organisations visées</span>
+                </a>
+                <a class="menu-item" href="#exemples">
+                    <span class="num">4</span><span>Exemples de ransomwares</span>
+                </a>
+                <a class="menu-item" href="#attaque">
+                    <span class="num">5</span><span>Comment fonctionne une attaque</span>
+                </a>
+            </nav>
+
+            <article class="article">
+                <section class="article-section" id="definition">
+                    <div class="article-title">
+                        <span class="small-icon"><i class="fa-solid fa-book-open"></i></span>
+                        <h2>1. Définition</h2>
+                    </div>
+                    <p>Une attaque de type rançongiciel, ou ransomware en anglais, consiste à compromettre un équipement ou un système d’information pour en bloquer l’accès, en chiffrer ou en copier les données. Une rançon est ensuite réclamée pour rétablir l’accès aux données et/ou empêcher leur divulgation.</p>
+                </section>
+
+                <section class="article-section" id="objectifs">
+                    <div class="article-title">
+                        <span class="small-icon"><i class="fa-solid fa-bullseye"></i></span>
+                        <h2>2. Objectifs des attaquants</h2>
+                    </div>
+                    <p>Les attaquants cherchent à extorquer de l’argent en promettant de restituer l’accès aux équipements ou aux données chiffrées, et parfois de ne pas divulguer les données dérobées. Ces promesses ne sont pas toujours tenues.</p>
+                </section>
+
+                <section class="article-section" id="cibles">
+                    <div class="article-title">
+                        <span class="small-icon"><i class="fa-solid fa-building"></i></span>
+                        <h2>3. Personnes et organisations visées</h2>
+                    </div>
+                    <p>Les attaques peuvent toucher des particuliers, des entreprises de toutes tailles, des établissements de santé et des services publics. Les collectivités représentent 24 % des incidents selon les chiffres présentés dans cette page.</p>
+                </section>
+
+                <section class="article-section" id="exemples">
+                    <div class="article-title">
+                        <span class="small-icon"><i class="fa-solid fa-bug"></i></span>
+                        <h2>4. Exemples de ransomwares</h2>
+                    </div>
+                    <ol class="ransomware-examples">
+                        <li class="ransomware-example">
+                            <h3>LockBit</h3>
+                            <p>Actif depuis 2019, LockBit est l’un des ransomwares les plus répandus. Plus de 100 millions de dollars auraient été extorqués en 2022. En 2023, environ 44 % des attaques de ransomware lui ont été attribuées. Ses victimes comprennent des acteurs de la santé, des gouvernements, de la finance et des PME.</p>
+                        </li>
+                        <li class="ransomware-example">
+                            <h3>Clop</h3>
+                            <p>Actif depuis 2019 et associé à la famille CryptoMix, Clop pratique la double extorsion : chiffrement des données et menace de divulgation. Le groupe a notamment exploité des vulnérabilités de logiciels tiers, comme lors de l’attaque MOVEit en 2023, qui a touché plus de 2 000 organisations.</p>
+                        </li>
+                        <li class="ransomware-example">
+                            <h3>Royal</h3>
+                            <p>Apparu en 2022, Royal est opéré de manière indépendante, sans le modèle Ransomware-as-a-Service utilisé par certains groupes. En 2023, une attaque contre la ville de Dallas a perturbé des services municipaux et entraîné la diffusion de notes de rançon sur le réseau interne.</p>
+                        </li>
+                        <li class="ransomware-example">
+                            <h3>BlackCat</h3>
+                            <p>Apparu en 2021, BlackCat, aussi appelé ALPHV, est écrit en Rust. En 2023, des attaques attribuées à ce groupe ont perturbé des services de paiement et des systèmes utilisés par des hôtels et des casinos.</p>
+                        </li>
+                    </ol>
+                    <a class="article-link" href="https://sensibilisation-cybersecurite.com/top-10-ransomware-les-plus-dangereux-2024/" target="_blank" rel="noopener noreferrer">En savoir plus sur les familles de ransomwares</a>
+                </section>
+
+                <section class="article-section" id="attaque">
+                    <div class="article-title">
+                        <span class="small-icon"><i class="fa-solid fa-shield-virus"></i></span>
+                        <h2>5. Comment fonctionne une attaque</h2>
+                    </div>
+                    <div class="step-row">
+                        <div class="step">
+                            <div class="step-icon"><i class="fa-solid fa-bug"></i></div>
+                            <p>Infection</p>
+                        </div>
+                        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="step">
+                            <div class="step-icon"><i class="fa-solid fa-lock"></i></div>
+                            <p>Chiffrement des données</p>
+                        </div>
+                        <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                        <div class="step">
+                            <div class="step-icon"><i class="fa-solid fa-coins"></i></div>
+                            <p>Demande de rançon</p>
+                        </div>
+                    </div>
+                    <div class="note">
+                        <h3>À savoir</h3>
+                        <p>Le paiement d’une rançon ne garantit pas la récupération des fichiers. Une attaque peut se terminer par une perte de données, même après paiement.</p>
+                    </div>
+                </section>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="logo">
+            <span class="logo-mark"><i class="fa-solid fa-shield-halved"></i></span>
+            <span>RANSOMWARE</span>
+        </div>
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="comprendre.html">Comprendre</a>
+            <a href="prevenir.html">Prévenir</a>
+            <a href="reagir.html">Réagir</a>
+            <a href="sources.html">Ressources</a>
+        </nav>
+    </footer>
+ </body>
+
+</html>
+<!-- Ancienne version conservée temporairement, mais non rendue.
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comprendre - Ransomware</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <header class="topbar">
+        <div class="logo">
+            <span class="logo-mark"><i class="fa-solid fa-shield-halved"></i></span>
+            <span>RANSOMWARE</span>
+        </div>
+
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="comprendre.html">Comprendre</a>
+            <a href="prevenir.html">Prévenir</a>
+            <a href="reagir.html">Réagir</a>
+            <a href="sources.html">Ressources</a>
+            <button class="nav-btn">Recherche</button>
+        </nav>
+    </header>
+
+    <section class="hero hero-blue">
+        <div class="hero-text">
+            <h1>Qu'est-ce qu'un ransomware ?</h1>
+        </div>
+
+        <div class="hero-visual">
+            <div class="device">
+                <i class="fa-solid fa-laptop"></i>
+                <div class="padlock">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="page-content">
+        <section class="info-grid">
+            <aside class="side-menu">
+                <div class="menu-item active">
+                    <span class="num">1</span>
+                    <span>Définition</span>
+                </div>
+                <div class="menu-item">
+                    <span class="num">2</span>
+                    <span>Objectifs des attaquants</span>
+                </div>
+                <div class="menu-item">
+                    <span class="num">3</span>
+                    <span>Personnes et organisations visées</span>
+                </div>
+                <div class="menu-item">
+                    <span class="num">4</span>
+                    <span>Exemples de ransomwares</span>
+                </div>
+                <div class="menu-item">
+                    <span class="num">5</span>
+                    <span>Comment fonctionne une attaque</span>
+                </div>
+            </aside>
+
+            <article class="article">
+                <div class="article-title">
+                    <span class="small-icon"><i class="fa-solid fa-book-open"></i></span>
+                    <h2>1. Définition</h2>
+                </div>
+
+                <p>
+                    Une attaque de type rançongiciel, ou ransomware en anglais, consiste à compromettre un équipement ou un système
+                    d’information pour en bloquer l’accès, en chiffrer et/ou en copier les données en réclamant une rançon à la victime pour
+                    les rendre à nouveau accessibles et/ou ne pas les divulguer.
+                </p>
+
+
+                <div class="menu-item">
+                    <span class="num">2</span>
+                   <h2> Objectifs des attaquants</h2>
+                </div>
+                <p>
+                    Extorquer de l’argent à la victime en échange de la promesse (pas toujours tenue) de lui
+                    restituer l’accès aux équipements ou aux données chiffrées et/ou de la non-divulgation de ses données dérobées.
+                </p>
+
+
+
+                <div class="menu-item">
+                    <span class="num">3</span>
+                   <h2> Personnes et organisations visées</h2>
+                </div>
+                <p>
+                    Les collectivités représentent 24% des incidents
+                </p>
+
+                <div class="menu-item">
+                    <span class="num">4</span>
+                    <h2>Exemples de ransomwares </h2>
+                </div>
+    
+                    <ol>
+                        <li>LockBit</li>
+                        <p>
+                            LockBit, actif depuis 2019, est l’un des ransomwares les plus répandus au monde. Plus de 100 M$ extorqués (estimation 2022).
+                            Environ 44 % des attaques de ransomware en 2023 attribuées à LockBit.
+                            les  Victimes : santé, gouvernements, finance, mais aussi de plus en plus de PME vulnérables.
+                        </p>
+
+                        <li>Clop</li>
+                        <p>
+                            Clop, actif depuis 2019, appartient à la famille des ransomwares CryptoMix.  <br>
+                            Caractéristiques principales : <br>
+                            
+                            Famille CryptoMix.
+                            Double extorsion (chiffrement + menace de divulgation).
+                            Exploitation de vulnérabilités dans des logiciels tiers (ex. : MOVEit). <br>
+
+                            Impact : <br>
+                            
+                            Forte augmentation d’activité en 2023.
+                            Plusieurs centaines d’attaques ont été recensées dans les secteurs santé, éducation et finance.
+                            Attaque MOVEit (2023) : plus de 2 000 organisations touchées et 95 millions de personnes impactées.
+                            Extorsion de millions de dollars en rançons.
+                        </p>
+
+                        <li>Royal</li>
+                        <p>
+                            Le ransomware Royal, apparu en 2022, s’est très vite fait une place parmi les cybermenaces les plus redoutées.
+                            
+                            Contrairement à de nombreux autres groupes qui utilisent le modèle de Ransomware-as-a-Service, Royal fonctionne de
+                            manière indépendante.
+                            
+                            Cela signifie que le même groupe conçoit, diffuse et gère ses attaques, ce qui lui permet de garder un contrôle total
+                            sur ses opérations. 
+
+                            <br>
+                            Impact : <br>
+                            
+                            Les rançons exigées atteignent régulièrement plusieurs millions de dollars.
+                            En mai 2023, la ville de Dallas (Texas) a été frappée : services municipaux paralysés, dont la police, et diffusion de
+                            notes de rançon via les imprimantes du réseau interne.
+                            Cet épisode a entraîné des interruptions graves de services essentiels, obligeant les autorités à une réponse d’urgence.
+
+                        </p>
+
+                        <li>BlackCat</li>
+                        <p>
+                            Apparu en 2021, BlackCat, fonctionnant sur le modèle du RaaS s’est rapidement distingué par son approche technique et
+                            son efficacité.
+                            
+                            L’une de ses particularités est d’être écrit en Rust, un langage de programmation qui complique les analyses par les
+                            experts en cybersécurité et rend le ransomware plus difficile à détecter. <br>
+
+                            Impact : <br>
+                            
+                            Avril 2023 : cyberattaque contre NCR (National Cash Register), perturbant la plateforme de paiement Aloha POS utilisée
+                            dans de nombreux restaurants. Résultat : terminaux bloqués pendant plusieurs jours.
+                            Septembre 2023 : attaques contre les chaînes de casinos et hôtels Caesars et MGM, causant des perturbations massives
+                            dans les systèmes informatiques et même dans les machines à sous.
+
+                        </p>
+                        <button>
+                            <a href="https://sensibilisation-cybersecurite.com/top-10-ransomware-les-plus-dangereux-2024/">En savoir plus</a>
+                        </button>
+
+                    </ol>
+                
+
+
+                <div class="article-title">
+                    <span class="small-icon"><i class="fa-solid fa-shield-virus"></i></span>
+                    <h2>Comment fonctionne une attaque</h2>
+                </div>
+
+                <div class="step-row">
+                    <div class="step">
+                        <div class="step-icon"><i class="fa-solid fa-bug"></i></div>
+                        <p>Infection</p>
+                    </div>
+                    <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    <div class="step">
+                        <div class="step-icon"><i class="fa-solid fa-lock"></i></div>
+                        <p>Chiffrement des données</p>
+                    </div>
+                    <div class="step-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                    <div class="step">
+                        <div class="step-icon"><i class="fa-solid fa-coins"></i></div>
+                        <p>Demande de rançon</p>
+                    </div>
+                </div>
+
+                <div class="note">
+                    <h3>À savoir</h3>
+                    <p>
+                        Le terme "rançon" ne garantit pas la récupération des données.
+                        Beaucoup d’attaques se terminent par une perte de fichiers,
+                        même après paiement.
+                    </p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="logo">
+            <span class="logo-mark"><i class="fa-solid fa-shield-halved"></i></span>
+            <span>RANSOMWARE</span>
+        </div>
+
+        <nav>
+            <a href="../index.html">Accueil</a>
+            <a href="comprendre.html">Comprendre</a>
+            <a href="prevenir.html">Prévenir</a>
+            <a href="reagir.html">Réagir</a>
+            <a href="sources.html">Ressources</a>
+        </nav>
+    </footer>
+ </body>
+
+</html>
+-->
